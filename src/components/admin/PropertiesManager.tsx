@@ -5,6 +5,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Plus, Pencil, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import PropertyForm from "./PropertyForm";
+import DebugBuckets from "src/components/admin/DebugBuckets.tsx"; 
+
 
 interface Property {
   id: string;
